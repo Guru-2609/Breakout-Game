@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f4f4f4;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #333;
+    overflow: hidden;
+}
+
+.game-container {
+    position: relative;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#gameCanvas {
+    background-color: #e0e0e0;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.game-info {
+    margin-top: 15px;
+    padding: 10px;
+    background: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+#level, #score {
+    margin: 5px 0;
+}
+
+/* Clean paddle design */
+#paddle {
+    transition: all 0.3s ease-in-out;
+}
+
+#paddle:hover {
+    transform: scale(1.1);
+}
+
+/* Subtle glow effect for level and score */
+#score, #level {
+    color: #333;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+/* Ball Animation */
+@keyframes ballBounce {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
